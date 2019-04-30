@@ -1,6 +1,6 @@
 Welcome to the HighwynnGame wiki!
 
-* Setting and Story 
+* [Setting and Story](https://github.com/TeaylThorn/HighwynnGame/wiki/Aesthetics) 
 * Aesthetics
 * Game Design 
 * Naming Standards
