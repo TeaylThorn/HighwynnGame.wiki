@@ -1,3 +1,10 @@
+Welcome to the world of Highwynn, a game that is set in a fantasy world where Light and Dark is in equal balance, until one decides that it is time to change...
+
+The main character is a young dragon who's goal is to bring back that balance through finding relics and shrines to unlock the final battle against the God of Darkness and to free the Gods of Light
+
+On this journey, our young dragon has a companion that is a shard of light that is there to help aid and illuminate where it can 
+
+
 "In the world of Highwynn, everything is peaceful and right. The Gods of light raise the sun and moon, bringing life and warmth to those that need it, and Darkness is there in the shadows, welcoming those whose time has come to pass and giving life to those that weaken in the light. But Darkness is jealous of the love that the Gods of Light have from the creatures of the world, and wants it for his own...
 One day, in a fit of rage, Darkness battles the other Gods and wins, banishing the forms of the sun and moon to another realm and sealing them there...
 
