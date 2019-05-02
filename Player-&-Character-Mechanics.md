@@ -22,7 +22,7 @@
 **Wisp Controls**
 
 Players will be in control of the wisp when it has been selected by pressing **I** (TBC)
-* Possess - Left mouse click + D 
-* Light Trail - Right click + W 
+* Possess - **Left mouse click + D** 
+* Light Trail - **Right click + W** 
 
 
