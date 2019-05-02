@@ -5,6 +5,8 @@
 * **Space bar** to jump, to glide players can double tap the **space bar**  
 * **Left click** for main attack
 * **Right click** for secondary attack
+* **E** to use sneak
+*
 
 
 ***
