@@ -8,5 +8,5 @@ GL = Game Level
 CAN = Character Animation 
 EA = Environment Art 
 
-An example = H_CA_Enemy01
-             H_GL_LevelPrototype01
+An example * H_CA_Enemy01
+           * H_GL_LevelPrototype01
