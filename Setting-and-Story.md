@@ -14,3 +14,5 @@ All but a few creatures changed when the land went dark, one of those creatures 
 Until... finally, they meet the God himself...
 
 Can they free the Gods of Light and bring order back to their world? Or will they be stuck in a world that lacks the life it once had..."
+
+Current updates to the story can be found on the Google Doc [[here]](https://docs.google.com/document/d/1ivqN0rbxhs4kIdpbA3IqTat5YS72E24CfPamFdv0GoU/edit?usp=sharing)
