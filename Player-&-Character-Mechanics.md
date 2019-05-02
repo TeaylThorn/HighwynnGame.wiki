@@ -1,19 +1,28 @@
 (To be fleshed out at a later date)
 
 **Basic Player Controls**
-* **D** forward 
-* **A** backward
-* **W** up
-* **S** down 
-* Hold **shift** to run 
-* **Space bar** to jump, to glide players can double tap the **space bar**  
-* **Left click** for main attack
-* **Right click** for secondary attack
-* Hold **E** to use sneak
-* Hold down **right click** to aim and **left click** to release companion (to cancel release right click)
-* Player **idles** when no movement is being made  
+* Forward - **D**
+* Back - **A**
+* Up - **W**
+* Down - **S**
+* Options menu/exit - **ESC**
+* Run - **Hold shift** 
+* Jump - **Space bar**  
+* Glide -  **Shift + space bar** 
+* Main attack - **Left click**
+* Secondary attack - **Right click**
+* Sneak Hold - **E**
+* Companion Boomerang - **Hold down right click to aim and left click to release (to cancel release right click)**
+* Idle - **no movement**   
+* Inventory (TBC) - **I**
 
 
 ***
+
+**Wisp Controls**
+
+Players will be in control of the wisp when it has been selected by pressing **I** (TBC)
+* Possess - Left mouse click + D 
+* Light Trail - Right click + W 
 
 
