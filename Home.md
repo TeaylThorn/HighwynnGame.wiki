@@ -7,3 +7,4 @@ Welcome to the HighwynnGame wiki!
 * [Coding Standards](https://github.com/TeaylThorn/HighwynnGame/wiki/Coding-Standards)
 * [Software Export Settings](https://github.com/TeaylThorn/HighwynnGame/wiki/Software-and-Export-Settings)
 * [Unity Checklist](https://github.com/TeaylThorn/HighwynnGame/wiki/Unity-Checklist)
+* [Player & Character Mechanics](https://github.com/TeaylThorn/HighwynnGame/wiki/Player-&-Character-Mechanics)
