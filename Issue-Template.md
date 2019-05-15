@@ -5,10 +5,10 @@
 A clear and concise description of what the bug is.
 
 **Version**
-- In which version/build of the game did this happen?
+* In which version/build of the game did this happen?
 (your builds should be somehow labelled - possibly just exe name)
 
-** To Reproduce **
+**To Reproduce**
 Steps to reproduce the behavior:
 1. Go to '...'
 1. Click on '....'
