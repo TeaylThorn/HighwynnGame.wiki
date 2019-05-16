@@ -8,3 +8,5 @@ Welcome to the HighwynnGame wiki!
 * [Software Export Settings](https://github.com/TeaylThorn/HighwynnGame/wiki/Software-and-Export-Settings)
 * [Unity Checklist](https://github.com/TeaylThorn/HighwynnGame/wiki/Unity-Checklist)
 * [Player & Character Mechanics](https://github.com/TeaylThorn/HighwynnGame/wiki/Player-&-Character-Mechanics)
+* [Enemy Movements](https://github.com/TeaylThorn/HighwynnGame/wiki/Enemy-Movements)
+* [Issue Template](https://github.com/TeaylThorn/HighwynnGame/wiki/Issue-Template)
