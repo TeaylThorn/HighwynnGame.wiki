@@ -1,30 +1,68 @@
-```
+**Describe the Bug**
 
-**Describe the bug**
+A clear and concise description of what the bug is 
 
-A clear and concise description of what the bug is.
 
-**Version**
-* In which version/build of the game did this happen?
-(your builds should be somehow labelled - possibly just exe name)
+
+***
+
+
+
+**Version** 
+
+In which version/build of the game did this happen? 
+
+
+
+***
+
+
 
 **To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-1. Click on '....'
-1. Scroll down to '....'
-1. See error
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+Steps to reproduce/replicate the behaviour
+1. Go to "..."
+1. Click on "..."
+1. Scroll down to "..." 
+1. See Error 
+
+
+
+***
+
+
+
+**Expected Behaviour**
+
+A clear and concise description of what you expected to happen 
+
+
+
+***
+
+
 
 **Screenshots**
-If applicable, add screenshots to help explain your problem.
 
-**Desktop System (please complete the following information):**
-- OS: [e.g. Windows10, Windows8.1, MacOSX]
+If applicable, add screenshots to help explain the problem 
 
-**Additional context**
-Add any other context about the problem here.
 
-```
+
+***
+
+
+
+**Desktop System**
+
+_please complete the following information_
+* OS: [e.g. Windows10, Windows8.1, MacOSX)
+
+
+
+***
+
+
+
+**Additional Context**
+
+Add any other context about the problem here 
