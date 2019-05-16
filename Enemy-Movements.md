@@ -1,14 +1,5 @@
 There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts the land, so to do the animals 
 
-***
-
-**Bear**
-* The bear attacks with its front paws, clawing/swiping at the player to deal damage
-* It will roar and stand on its hind legs when it spots the player, running forward a few paces afterwards and attacks 
-* Will have a possible animation of a clawing motion when player gets hit 
-* Has a roar/growl recording 
-* Will have an idle, lumbering walk when not in motion 
-
 
 ***
 **Stag**
@@ -51,6 +42,15 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 ***
 **Mini Bosses**
 
+**Bear Mini Boss Level Two**
+* The bear attacks with its front paws, clawing/swiping at the player to deal damage
+* It will roar and stand on its hind legs when it spots the player, running forward a few paces afterwards and attacks 
+* Will have a possible animation of a clawing motion when player gets hit 
+* Has a roar/growl recording 
+* Will have an idle, lumbering walk when not in motion 
+
+***
+
 **Bird Mini Boss** 
 * Swoops player
 * Pecks/bites player to deal damage 
@@ -66,3 +66,6 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 * Will have biting and clawing animation when using these attacks
 * Roar recording 
 * Stalks around the scene "hunting" the player 
+
+
+
