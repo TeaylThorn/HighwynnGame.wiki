@@ -12,6 +12,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Fox**
+![H_CA_EnemyFox_01](https://user-images.githubusercontent.com/49274927/58243430-33843180-7d83-11e9-8512-e9bf02936575.png)
+
 * The fox attacks the player by biting 
 * A bite animation will appear when it deals damage 
 * The fox will run at the player when spotted 
@@ -19,6 +21,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Boar** 
+![H_CA_EnemyBoar01](https://user-images.githubusercontent.com/49274927/58243461-439c1100-7d83-11e9-83aa-4378ab495dbc.png)
+
 * The boar will deal charge at the player to deal damage
 * When it runs through the player, it flicks its head up to lift the player to deal damage
 * Stomping walk when not in motion 
@@ -26,6 +30,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Capybura**
+![H_CA_EnemyCapyburra01](https://user-images.githubusercontent.com/49274927/58243481-4e56a600-7d83-11e9-8120-d05937b5197c.png)
+
 * Bites Player to deal damage 
 * Because capybura's are social animals, they swarm the player when spotted 
 * angry noise(??)
@@ -45,6 +51,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 **Mini Bosses**
 
 **Bear Mini Boss Level Two**
+![H_CA_EnemyBear01](https://user-images.githubusercontent.com/49274927/58243544-64fcfd00-7d83-11e9-99b3-731ae78be80a.png)
+
 * The bear attacks with its front paws, clawing/swiping at the player to deal damage
 * It will roar and stand on its hind legs when it spots the player, running forward a few paces afterwards and attacks 
 * Will have a possible animation of a clawing motion when player gets hit 
