@@ -3,6 +3,8 @@ There are multiple enemies in the world of Highwynn, as Darkness slowly corrupts
 
 ***
 **Stag**
+![H_CA_EnemyStag01](https://user-images.githubusercontent.com/49274927/58243386-1c454400-7d83-11e9-911b-599c63e6cfc6.png)
+
 * The stag impales the player with it antlers whilst it charges 
 * this deals damage to the player
 * It has a grazing animation when it hasn't spotted the player 
