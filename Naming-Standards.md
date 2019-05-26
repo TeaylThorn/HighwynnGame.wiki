@@ -2,6 +2,7 @@ The Naming Standards for Highwynn
 
 * H = Highwynn
 * CA = Character Art
+* SEA = Special Effects Art
 * LA = Level Art
 * GB = Game Build
 * GL = Game Level 
