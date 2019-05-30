@@ -40,3 +40,4 @@ We leave this semester with a good foundation to build our game from when we re-
 * Depending on the game and workflow, settle on an art style early (or later)
 * Experiment! 
 * Take a step back and observe/look/ask for opinions 
+* Ask for help when you need it 
