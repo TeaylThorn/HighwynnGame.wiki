@@ -10,4 +10,4 @@ Welcome to the HighwynnGame wiki!
 * [Player & Character Mechanics](https://github.com/TeaylThorn/HighwynnGame/wiki/Player-&-Character-Mechanics)
 * [Enemy Movements](https://github.com/TeaylThorn/HighwynnGame/wiki/Enemy-Movements)
 * [Issue Template](https://github.com/TeaylThorn/HighwynnGame/wiki/Issue-Template)
-* ["Postmortem"] (https://github.com/TeaylThorn/HighwynnGame/wiki/%22Postmortem%22)
+* ["Postmortem"](https://github.com/TeaylThorn/HighwynnGame/wiki/%22Postmortem%22)
