@@ -2,7 +2,7 @@ Welcome to the HighwynnGame wiki!
 
 * [Setting and Story](https://github.com/TeaylThorn/HighwynnGame/wiki/Setting-and-Story) 
 * [Aesthetics](https://github.com/TeaylThorn/HighwynnGame/wiki/Aesthetics)
-* [Game Design](https://github.com/TeaylThorn/HighwynnGame/wiki/Game-Design) 
+
 * [Naming Standards](https://github.com/TeaylThorn/HighwynnGame/wiki/Naming-Standards)
 * [Coding Standards](https://github.com/TeaylThorn/HighwynnGame/wiki/Coding-Standards)
 * [Software Export Settings](https://github.com/TeaylThorn/HighwynnGame/wiki/Software-and-Export-Settings)
