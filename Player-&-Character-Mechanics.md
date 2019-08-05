@@ -11,7 +11,7 @@
 * Glide -  **Shift + space bar** 
 * Main attack - **Left click**
 * Secondary attack - **Right click**
-* Sneak Hold - **E**
+* Crawl/Crouch Hold - **E**
 * Companion Boomerang - **Hold down right click to aim and left click to release (to cancel release right click)**
 * Idle - **no movement**   
 * Inventory (TBC) - **I**
