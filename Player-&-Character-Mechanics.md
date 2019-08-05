@@ -8,7 +8,7 @@
 * Options menu/exit - **ESC**
 * Run - **Hold shift** 
 * Jump - **Space bar**  
-* Glide -  **Shift + space bar** 
+* Double Jump - **Space bar twice**
 * Main attack - **Left click**
 * Secondary attack - **Right click**
 * Crawl/Crouch Hold - **E**
